@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WideCodeBR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">WideCode <span class="br">BR</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="serviços.html">Serviços</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Capa -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Na WideCodeBR criamos sites e construímos sonhos em realidade</h1>
+      <button onclick="rolarPara('#sobre')">Descubra Mais</button>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+<!-- Sobre -->
+<section id="sobre" class="sobre">
+  <h2>Sobre a WideCodeBR</h2>
+  <div class="sobre-grid">
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" alt="Inovação">
+      <h3>Inovação</h3>
+      <p>Criamos soluções digitais criativas e personalizadas para destacar a sua marca.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Equipe">
+      <h3>Equipe dedicada</h3>
+      <p>Trabalhamos lado a lado com você para transformar suas ideias em realidade.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/565/565547.png" alt="Performance">
+      <h3>Performance</h3>
+      <p>Sites rápidos, responsivos e otimizados para oferecer a melhor experiência.</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Serviços -->
+<section id="servicos" class="servicos">
+  <h2>Nossos Serviços</h2>
+  <div class="grid-servicos">
+    <div class="card-servico">
+      <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" alt="Landing Pages">
+      <h3>Landing Pages</h3>
+      <p>Páginas otimizadas para conversão, ideais para campanhas e vendas rápidas.</p>
+    </div>
+    <div class="card-servico">
+      <img src="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" alt="Sites Responsivos">
+      <h3>Sites Responsivos</h3>
+      <p>Sites que se adaptam a qualquer dispositivo, garantindo a melhor experiência.</p>
+    </div>
+    <div class="card-servico">
+      <img src="https://cdn-icons-png.flaticon.com/512/3198/3198149.png" alt="E-commerce">
+      <h3>E-commerce</h3>
+      <p>Lojas virtuais completas, seguras e com alto desempenho para vender mais.</p>
+    </div>
+   
+  </div>
+</section>
+
+
+
+<!-- Contato -->
+<section id="contato" class="contato">
+  <h2>Entre em Contato</h2>
+  <div class="contato-container">
+    
+    <!-- Formulário -->
+    <form id="form-contato" class="form-contato">
+      <input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
+      <input type="email" id="email" name="email" placeholder="Seu Email" required>
+      <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+
+    <!-- Informações de contato -->
+    <div class="info-contato">
+      <h3>Informações</h3>
+      <p><strong>📍 Endereço:</strong> Recife - PE, 52081050</p>
+      <p><strong>📧 E-mail:</strong> vinigabrielborba@gmail.com</p>
+      <p><strong>📱 WhatsApp:</strong> +55 81 99420-1799</p>
+      
+      <!-- Botão WhatsApp -->
+      <a href="https://wa.me/5581994201799?text=Ol%C3%A1,%20gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os." 
+         target="_blank" 
+         class="btn-whatsapp">
+         💬 Falar no WhatsApp
+      </a>
+
+      <!-- Mapa -->
+      <div class="mapa">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.226282239827!2d-34.88336828478988!3d-8.053647790729946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab18f6bc3941d5%3A0x36c5b8567f637a28!2sRecife%20-%20PE!5e0!3m2!1spt-BR!2sbr!4v1695678900000" 
+          width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Script para enviar direto ao WhatsApp -->
+<script>
+document.getElementById('form-contato').addEventListener('submit', function(e) {
+  e.preventDefault(); // impede o envio normal
+
+  const nome = document.getElementById('nome').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const mensagem = document.getElementById('mensagem').value.trim();
+
+  const texto = `Olá, meu nome é ${nome}. Meu e-mail é ${email}. Mensagem: ${mensagem}`;
+  const numero = '5581994201799';
+  const url = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+
+  window.open(url, '_blank');
+});
+</script>
+
+
+  <footer>
+    <p>© 2025 WideCodeBR - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
