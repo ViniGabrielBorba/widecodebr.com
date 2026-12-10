@@ -1,65 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Serviços - WideCodeBR</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a17">
+  <meta name="description" content="Conheça os serviços digitais da WideCodeBR: sites, landing pages, lojas virtuais, SEO, manutenção e consultoria.">
+  <title>Serviços — WideCodeBR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <div class="logo">WideCode <span class="br">BR</span></div>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="serviços.html" class="ativo">Serviços</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="WideCodeBR, página inicial"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>widecode<span class="brand-accent">br</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegação principal"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a class="is-current" href="serviços.html" aria-current="page">Serviços</a><a class="nav-cta" href="contato.html">Vamos conversar <span aria-hidden="true">↗</span></a></nav>
   </header>
-
-  <!-- Seção Serviços -->
-  <section class="servicos-pagina">
-    <h1>Nossos Serviços</h1>
-    <p>Oferecemos soluções digitais completas para seu negócio se destacar na web.</p>
-
-    <div class="grid-servicos">
-      <div class="card-servico">
-        <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" alt="Landing Pages">
-        <h3>Landing Pages</h3>
-        <p>Páginas otimizadas para conversão, ideais para campanhas e vendas rápidas.</p>
-      </div>
-      <div class="card-servico">
-        <img src="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" alt="Sites Responsivos">
-        <h3>Sites Responsivos</h3>
-        <p>Sites que se adaptam a qualquer dispositivo, garantindo a melhor experiência.</p>
-      </div>
-      <div class="card-servico">
-        <img src="https://cdn-icons-png.flaticon.com/512/3198/3198149.png" alt="E-commerce">
-        <h3>E-commerce</h3>
-        <p>Lojas virtuais completas, seguras e com alto desempenho para vender mais.</p>
-      </div>
-      <div class="card-servico">
-        <img src="https://cdn-icons-png.flaticon.com/512/565/565547.png" alt="SEO">
-        <h3>SEO</h3>
-        <p>Otimização para buscadores, ajudando seu site a alcançar melhores posições.</p>
-      </div>
-      <div class="card-servico">
-        <img src="https://cdn-icons-png.flaticon.com/512/888/888847.png" alt="Manutenção">
-        <h3>Manutenção de Sites</h3>
-        <p>Atualizações e suporte contínuo para manter seu site sempre funcionando.</p>
-      </div>
-      <div class="card-servico">
-        <img src="https://cdn-icons-png.flaticon.com/512/1829/1829647.png" alt="Consultoria">
-        <h3>Consultoria Digital</h3>
-        <p>Orientação estratégica para melhorar a presença online e performance do seu negócio.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 WideCodeBR - Todos os direitos reservados.</p>
+  <main id="conteudo">
+    <section class="page-hero section-shell">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> Serviços digitais</p>
+      <h1>Boas ideias merecem<br><span class="text-highlight">boas experiências.</span></h1>
+      <p class="page-intro">Do primeiro clique à próxima fase do seu negócio, criamos soluções digitais pensadas para os seus objetivos.</p>
+      <a class="button button-primary" href="contato.html">Conte sua ideia <span aria-hidden="true">↗</span></a>
+      <div class="page-orbit" aria-hidden="true">✳</div>
+    </section>
+    <section class="service-list section-shell" aria-label="Lista de serviços">
+      <article class="service-row" id="sites"><span class="service-row-number">01</span><span class="service-row-icon">✳</span><div><p class="eyebrow">Presença digital</p><h2>Sites institucionais</h2><p>Apresente sua empresa com uma presença digital profissional, responsiva e com conteúdo organizado para seus clientes.</p></div><a href="contato.html" aria-label="Solicitar site institucional">↗</a></article>
+      <article class="service-row" id="landing-pages"><span class="service-row-number">02</span><span class="service-row-icon">↗</span><div><p class="eyebrow">Campanhas e lançamentos</p><h2>Landing pages</h2><p>Uma página focada em uma oferta, campanha ou lançamento, com informação clara e um caminho direto para a ação.</p></div><a href="contato.html" aria-label="Solicitar landing page">↗</a></article>
+      <article class="service-row" id="lojas"><span class="service-row-number">03</span><span class="service-row-icon">◈</span><div><p class="eyebrow">Vendas online</p><h2>Lojas virtuais</h2><p>Estruture seus produtos em uma experiência de compra intuitiva, adaptada à identidade da sua marca.</p></div><a href="contato.html" aria-label="Solicitar loja virtual">↗</a></article>
+      <article class="service-row" id="seo"><span class="service-row-number">04</span><span class="service-row-icon">⌕</span><div><p class="eyebrow">Descoberta</p><h2>Otimização para buscas</h2><p>Melhorias de conteúdo e estrutura para ajudar buscadores a entenderem melhor as páginas do seu site.</p></div><a href="contato.html" aria-label="Conversar sobre otimização para buscas">↗</a></article>
+      <article class="service-row" id="manutencao"><span class="service-row-number">05</span><span class="service-row-icon">⟳</span><div><p class="eyebrow">Cuidado contínuo</p><h2>Manutenção de sites</h2><p>Atualizações e ajustes para manter seu site alinhado às necessidades atuais do seu negócio.</p></div><a href="contato.html" aria-label="Conversar sobre manutenção de site">↗</a></article>
+      <article class="service-row" id="consultoria"><span class="service-row-number">06</span><span class="service-row-icon">◎</span><div><p class="eyebrow">Direção digital</p><h2>Consultoria</h2><p>Converse com a gente para entender prioridades e encontrar próximos passos para sua presença online.</p></div><a href="contato.html" aria-label="Conversar sobre consultoria">↗</a></article>
+    </section>
+    <section class="contact-banner section-shell">
+      <div><p class="eyebrow">Não sabe por onde começar?</p><h2>A gente começa<br><span>conversando.</span></h2></div>
+      <a class="button button-light" href="contato.html">Fale com a gente <span aria-hidden="true">↗</span></a><span class="banner-star" aria-hidden="true">✳</span>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>widecode<span class="brand-accent">br</span></span></a><p>Ideias bem construídas merecem a web.</p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> WideCodeBR. Todos os direitos reservados.</span><a href="contato.html">Recife, PE <span aria-hidden="true">↗</span></a></div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

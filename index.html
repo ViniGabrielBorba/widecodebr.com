@@ -1,142 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WideCodeBR</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a17">
+  <meta name="description" content="A WideCodeBR cria experiências digitais sob medida: sites, landing pages e lojas virtuais para marcas que querem crescer.">
+  <title>WideCodeBR — Ideias que ganham vida na web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <div class="logo">WideCode <span class="br">BR</span></div>
-    <nav>
-      <a href="index.html">Home</a>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="WideCodeBR, página inicial">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>widecode<span class="brand-accent">br</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+      <a class="is-current" href="index.html" aria-current="page">Início</a>
       <a href="sobre.html">Sobre</a>
       <a href="serviços.html">Serviços</a>
-      <a href="contato.html">Contato</a>
+      <a class="nav-cta" href="contato.html">Vamos conversar <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
-  <!-- Capa -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Na WideCodeBR criamos sites e construímos sonhos em realidade</h1>
-      <button onclick="rolarPara('#sobre')">Descubra Mais</button>
-    </div>
-  </section>
-
-  <!-- Sobre -->
-<!-- Sobre -->
-<section id="sobre" class="sobre">
-  <h2>Sobre a WideCodeBR</h2>
-  <div class="sobre-grid">
-    <div class="card">
-      <img src="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" alt="Inovação">
-      <h3>Inovação</h3>
-      <p>Criamos soluções digitais criativas e personalizadas para destacar a sua marca.</p>
-    </div>
-    <div class="card">
-      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Equipe">
-      <h3>Equipe dedicada</h3>
-      <p>Trabalhamos lado a lado com você para transformar suas ideias em realidade.</p>
-    </div>
-    <div class="card">
-      <img src="https://cdn-icons-png.flaticon.com/512/565/565547.png" alt="Performance">
-      <h3>Performance</h3>
-      <p>Sites rápidos, responsivos e otimizados para oferecer a melhor experiência.</p>
-    </div>
-  </div>
-</section>
-
-
-
-  <!-- Serviços -->
-<section id="servicos" class="servicos">
-  <h2>Nossos Serviços</h2>
-  <div class="grid-servicos">
-    <div class="card-servico">
-      <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" alt="Landing Pages">
-      <h3>Landing Pages</h3>
-      <p>Páginas otimizadas para conversão, ideais para campanhas e vendas rápidas.</p>
-    </div>
-    <div class="card-servico">
-      <img src="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" alt="Sites Responsivos">
-      <h3>Sites Responsivos</h3>
-      <p>Sites que se adaptam a qualquer dispositivo, garantindo a melhor experiência.</p>
-    </div>
-    <div class="card-servico">
-      <img src="https://cdn-icons-png.flaticon.com/512/3198/3198149.png" alt="E-commerce">
-      <h3>E-commerce</h3>
-      <p>Lojas virtuais completas, seguras e com alto desempenho para vender mais.</p>
-    </div>
-   
-  </div>
-</section>
-
-
-
-<!-- Contato -->
-<section id="contato" class="contato">
-  <h2>Entre em Contato</h2>
-  <div class="contato-container">
-    
-    <!-- Formulário -->
-    <form id="form-contato" class="form-contato">
-      <input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
-      <input type="email" id="email" name="email" placeholder="Seu Email" required>
-      <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
-      <button type="submit">Enviar Mensagem</button>
-    </form>
-
-    <!-- Informações de contato -->
-    <div class="info-contato">
-      <h3>Informações</h3>
-      <p><strong>📍 Endereço:</strong> Recife - PE, 52081050</p>
-      <p><strong>📧 E-mail:</strong> vinigabrielborba@gmail.com</p>
-      <p><strong>📱 WhatsApp:</strong> +55 81 99420-1799</p>
-      
-      <!-- Botão WhatsApp -->
-      <a href="https://wa.me/5581994201799?text=Ol%C3%A1,%20gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os." 
-         target="_blank" 
-         class="btn-whatsapp">
-         💬 Falar no WhatsApp
-      </a>
-
-      <!-- Mapa -->
-      <div class="mapa">
-        <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.226282239827!2d-34.88336828478988!3d-8.053647790729946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab18f6bc3941d5%3A0x36c5b8567f637a28!2sRecife%20-%20PE!5e0!3m2!1spt-BR!2sbr!4v1695678900000" 
-          width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy">
-        </iframe>
+  <main id="conteudo">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Estúdio digital independente</p>
+        <h1>Ideias incríveis merecem <span class="text-highlight">uma presença</span> à altura.</h1>
+        <p class="hero-description">Criamos experiências digitais que aproximam sua marca das pessoas — com estratégia, design e tecnologia em cada detalhe.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="contato.html">Comece seu projeto <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="serviços.html">Conheça os serviços <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Do primeiro rascunho ao próximo passo da sua marca.</div>
       </div>
-    </div>
+      <div class="hero-art" aria-label="Ilustração de uma interface digital em construção" role="img">
+        <div class="art-glow"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="art-card art-card-back"><span class="tiny-label">IDEIA / 01</span><div class="skeleton skeleton-wide"></div><div class="skeleton skeleton-short"></div><div class="skeleton-row"><i></i><i></i><i></i></div></div>
+        <div class="art-card art-card-main">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>seu próximo site</span><span class="window-arrow">↗</span></div>
+          <div class="mock-content"><span class="mock-kicker">FEITO PARA IR ALÉM</span><div class="mock-title">Sua marca,<br><em>em movimento.</em></div><div class="mock-cta">Descubra <b>↗</b></div></div>
+        </div>
+        <div class="floating-tag"><span class="tag-spark">✳</span> feito sob medida</div>
+        <div class="art-caption">ESTRATÉGIA <span>·</span> DESIGN <span>·</span> CÓDIGO</div>
+      </div>
+      <a class="scroll-cue" href="#manifesto" aria-label="Role para conhecer mais"><span></span> Role para explorar</a>
+    </section>
 
-  </div>
-</section>
+    <section class="manifesto section-shell" id="manifesto">
+      <p class="eyebrow">Muito além de estar online</p>
+      <div class="manifesto-content">
+        <h2>Um bom site não só aparece.<br><span>Ele faz sua marca ser lembrada.</span></h2>
+        <p>Unimos pensamento estratégico e execução cuidadosa para transformar sua presença digital em uma experiência clara, útil e com a personalidade do seu negócio.</p>
+      </div>
+      <div class="principles">
+        <article class="principle"><span class="principle-number">01</span><div><h3>Feito para você</h3><p>Design e conteúdo alinhados com o que torna sua marca única.</p></div><span class="principle-arrow">↗</span></article>
+        <article class="principle"><span class="principle-number">02</span><div><h3>Fácil de usar</h3><p>Experiências pensadas para pessoas, em qualquer tamanho de tela.</p></div><span class="principle-arrow">↗</span></article>
+        <article class="principle"><span class="principle-number">03</span><div><h3>Pronto para crescer</h3><p>Uma base digital para acompanhar o próximo capítulo do seu negócio.</p></div><span class="principle-arrow">↗</span></article>
+      </div>
+    </section>
 
-<!-- Script para enviar direto ao WhatsApp -->
-<script>
-document.getElementById('form-contato').addEventListener('submit', function(e) {
-  e.preventDefault(); // impede o envio normal
+    <section class="services-preview section-shell">
+      <div class="section-heading">
+        <div><p class="eyebrow">O que podemos criar juntos</p><h2>Seu próximo passo<br>começa <span class="text-highlight">aqui.</span></h2></div>
+        <a class="text-link" href="serviços.html">Ver todos os serviços <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="service-grid">
+        <a class="service-tile" href="serviços.html#sites"><span class="tile-icon">✳</span><span class="tile-index">01 / PRESENÇA</span><h3>Sites institucionais</h3><p>Uma casa digital que apresenta sua marca com clareza e personalidade.</p><span class="tile-link">Explorar serviço <b>↗</b></span></a>
+        <a class="service-tile tile-featured" href="serviços.html#landing-pages"><span class="tile-icon">↗</span><span class="tile-index">02 / CONVERSÃO</span><h3>Landing pages</h3><p>Páginas objetivas para apresentar uma ideia, campanha ou produto.</p><span class="tile-link">Explorar serviço <b>↗</b></span></a>
+        <a class="service-tile" href="serviços.html#lojas"><span class="tile-icon">◈</span><span class="tile-index">03 / COMÉRCIO</span><h3>Lojas virtuais</h3><p>Uma experiência de compra online simples e alinhada ao seu negócio.</p><span class="tile-link">Explorar serviço <b>↗</b></span></a>
+      </div>
+    </section>
 
-  const nome = document.getElementById('nome').value.trim();
-  const email = document.getElementById('email').value.trim();
-  const mensagem = document.getElementById('mensagem').value.trim();
+    <section class="about-strip section-shell">
+      <div class="about-art"><img src="sobre_img.jpeg" alt="Imagem da equipe da WideCodeBR" loading="lazy"><span class="image-stamp">IDEIAS<br>EM MOVIMENTO</span></div>
+      <div class="about-copy"><p class="eyebrow">Um pouco sobre nós</p><h2>Trabalho próximo.<br><span>Resultado com propósito.</span></h2><p>A WideCodeBR nasceu da vontade de tornar a tecnologia mais próxima de quem tem algo bom para oferecer. Cada projeto começa com uma conversa e é construído com atenção aos detalhes.</p><a class="text-link" href="sobre.html">Conheça a WideCodeBR <span aria-hidden="true">→</span></a></div>
+    </section>
 
-  const texto = `Olá, meu nome é ${nome}. Meu e-mail é ${email}. Mensagem: ${mensagem}`;
-  const numero = '5581994201799';
-  const url = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+    <section class="contact-banner section-shell">
+      <div><p class="eyebrow">Tem um projeto em mente?</p><h2>Vamos tirar sua ideia<br><span>do papel.</span></h2></div>
+      <a class="button button-light" href="contato.html">Fale com a gente <span aria-hidden="true">↗</span></a>
+      <span class="banner-star" aria-hidden="true">✳</span>
+    </section>
+  </main>
 
-  window.open(url, '_blank');
-});
-</script>
-
-
-  <footer>
-    <p>© 2025 WideCodeBR - Todos os direitos reservados.</p>
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>widecode<span class="brand-accent">br</span></span></a>
+    <p>Ideias bem construídas merecem a web.</p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> WideCodeBR. Todos os direitos reservados.</span><a href="contato.html">Recife, PE <span aria-hidden="true">↗</span></a></div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
